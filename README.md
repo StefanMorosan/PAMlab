@@ -5,19 +5,32 @@ Moroșan Ștefan, grupa TI-232, UTM.
 | Lab | Temă | Folder |
 |-----|------|--------|
 | 1 | UI controls simple și evenimente: calculator consum combustibil | `lab1` |
-| 2 | _în lucru_ | `lab2` |
+| 2 | Interfață statică după designul din Figma (ecranele Home și Fitness), navigare între ecrane | `lab2` |
 | 3 | State management (Cubit), JSON local, căutare/filtrare/sortare/favorite, pagină de detalii | `lab3` |
 | 4 | Servicii web REST (HTTP), serializare JSON, Clean Architecture | `lab4` |
 
-Laboratoarele 3 și 4 implementează varianta **V3 – Fitness** din Figma (ecranele „Home v2” și „Fitness”).
+Laboratoarele 2, 3 și 4 implementează varianta **V3 – Fitness** din Figma (ecranele „Home v2” și „Fitness”).
 
 ## Rulare
 
 ```powershell
-cd lab4            # sau lab1, lab3
+cd lab4            # sau lab1, lab2, lab3
 flutter pub get
 flutter run -d chrome
 ```
+
+## Lab 2 – structura
+
+```
+lib/
+├── core/        culori și temă
+├── models/      clase simple (Feed, Workout, GymDetails, ...)
+├── data/        mock_data.dart: datele scrise direct în cod
+├── widgets/     componente UI (HomeHeader, ChallengeCard, WorkoutCard, ...)
+└── screens/     HomeScreen ("Home v2") și DetailsScreen ("Fitness")
+```
+
+Interacțiuni: selectarea filtrului (setState), „Start Now”, apăsarea pe un card deschide detaliile, „Read more”, „Reserve”.
 
 ## Lab 3 – structura
 

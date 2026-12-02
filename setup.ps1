@@ -3,7 +3,7 @@
 #   powershell -ExecutionPolicy Bypass -File .\setup.ps1
 
 $root = $PSScriptRoot
-$labs = @('lab1', 'lab3', 'lab4')
+$labs = @('lab1', 'lab2', 'lab3', 'lab4')
 $problems = @()
 
 function Run-Step($description, [scriptblock]$command) {
@@ -63,7 +63,7 @@ if (-not (git config user.email)) {
 }
 
 git add .
-git commit -m "Laboratoare PAM: lab1, lab3, lab4"
+git commit -m "Laboratoare PAM: lab1-lab4"
 
 Write-Host ""
 Write-Host "Creeaza pe github.com un repository GOL numit LaboratoarePAM (fara README)." -ForegroundColor Cyan
