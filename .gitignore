@@ -1,0 +1,8 @@
+# Fișiere generate de Flutter / IDE (fiecare lab are și propriul .gitignore)
+**/build/
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+.idea/
+*.iml
+.DS_Store
